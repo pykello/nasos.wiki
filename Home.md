@@ -10,4 +10,5 @@ Welcome to the nasos wiki!
 * player dies on shoot
 * out of page enemies get restored
 * background stars
+* enemy rotates
 
