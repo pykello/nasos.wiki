@@ -7,8 +7,8 @@ Welcome to the nasos wiki!
 * smoother keyboard [done]
 * player dies on enemy collision [done]
 * player animates on death [done]
-* enemy shoots
-* player dies on shoot
+* enemy shoots [done]
+* player dies on shoot [done]
 * out of page enemies get restored
 * background stars
 * enemy rotates
