@@ -1,0 +1,13 @@
+Welcome to the nasos wiki!
+
+## TODO
+* player shoots
+* enemy dies on shoot
+* enemy animates on death
+* player dies on enemy collision
+* player animates on death
+* enemy shoots
+* player dies on shoot
+* out of page enemies get restored
+* background stars
+
