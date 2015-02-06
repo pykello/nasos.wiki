@@ -4,7 +4,7 @@ Welcome to the nasos wiki!
 * player shoots [done]
 * enemy dies on shoot [done]
 * enemy animates on death [done]
-* smoother keyboard
+* smoother keyboard [done]
 * player dies on enemy collision
 * player animates on death
 * enemy shoots
