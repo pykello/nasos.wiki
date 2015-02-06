@@ -1,7 +1,7 @@
 Welcome to the nasos wiki!
 
 ## TODO
-* player shoots
+* player shoots [done]
 * enemy dies on shoot
 * enemy animates on death
 * player dies on enemy collision
