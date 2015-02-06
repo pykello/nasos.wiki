@@ -12,4 +12,9 @@ Welcome to the nasos wiki!
 * out of page enemies get restored
 * background stars
 * enemy rotates
+* background sound
+* shooting sound
+* player explosion sound
+* enemy explosion sound
+* enemy jumping sound
 
