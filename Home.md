@@ -9,7 +9,7 @@ Welcome to the nasos wiki!
 * player animates on death [done]
 * enemy shoots [done]
 * player dies on shoot [done]
-* out of page enemies get restored
+* out of page enemies get restored [done]
 * background stars
 * enemy rotates
 * background sound
