@@ -11,7 +11,7 @@ Welcome to the nasos wiki!
 * player dies on shoot [done]
 * out of page enemies get restored [done]
 * background stars
-* enemy rotates
+* enemy rotates [done]
 * background sound
 * shooting sound
 * player explosion sound
