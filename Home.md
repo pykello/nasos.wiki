@@ -22,5 +22,6 @@ Welcome to the nasos wiki!
 * score
 * game over
 * menu
-
+* better jump decider
+* readme
 
