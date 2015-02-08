@@ -16,5 +16,5 @@ Welcome to the nasos wiki!
 * shooting sound [done]
 * player explosion sound [done]
 * enemy explosion sound [done]
-* enemy jumping sound
+* enemy jumping sound [done]
 
