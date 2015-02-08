@@ -17,4 +17,10 @@ Welcome to the nasos wiki!
 * player explosion sound [done]
 * enemy explosion sound [done]
 * enemy jumping sound [done]
+* restart game
+* lifes
+* score
+* game over
+* menu
+
 
