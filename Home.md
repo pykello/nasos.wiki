@@ -21,7 +21,7 @@ Welcome to the nasos wiki!
 * lifes [done]
 * score
 * game over
-* menu
+* menu [done]
 * better jump decider
 * readme
 
