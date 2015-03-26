@@ -23,5 +23,5 @@ Welcome to the nasos wiki!
 * game over
 * menu [done]
 * better jump decider
-* readme
+* readme [done]
 
